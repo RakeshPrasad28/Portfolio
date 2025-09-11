@@ -22,7 +22,7 @@ const mywork_data = [
         w_no:3,
         w_name:"Web design",
         w_img:project3_img,
-        link:"https://mymuvie.netlify.app/",
+        // link:"",
     }
 ]
  
