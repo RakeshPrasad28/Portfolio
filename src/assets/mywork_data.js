@@ -8,19 +8,19 @@ import project6_img from '../assets/project_6.svg'
 const mywork_data = [
     {
         w_no:1,
-        w_name:"Web design",
+        w_name:"Latest Movies and TV Shows",
         w_img:project1_img,
         link:"https://mymuvie.netlify.app/",
     },
     {
         w_no:2,
-        w_name:"Web design",
+        w_name:"Book Tickets for movies",
         w_img:project2_img,
         link:"https://quick-show-iota-three.vercel.app/",
     },
     {
         w_no:3,
-        w_name:"Web design",
+        w_name:"Chat Application",
         w_img:project3_img,
         link:"http://13.211.202.186:3000",
     }

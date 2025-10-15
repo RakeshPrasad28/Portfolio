@@ -15,14 +15,26 @@ function MyWork() {
           const imageElement = <img key={index} src={work.w_img} alt="" />;
 
           return work.link ? (
-            <a
-              key={index}
-              href={work.link}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {imageElement}
-            </a>
+            <div>
+              <a
+                key={index}
+                href={work.link}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {imageElement}
+              </a>
+              <h2
+                style={{
+                  marginTop: "10px",
+                  textAlign: "center",
+                  color: "gray",
+                  fontWeight: 800,
+                }}
+              >
+                {work.w_name}
+              </h2>
+            </div>
           ) : (
             imageElement
           );
