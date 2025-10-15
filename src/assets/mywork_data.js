@@ -1,6 +1,6 @@
 import project1_img from '../assets/movie.png'
 import project2_img from '../assets/quickshow.png'
-import project3_img from '../assets/expense.png'
+import project3_img from '../assets/chat-app.png'
 import project4_img from '../assets/project_4.svg'
 import project5_img from '../assets/project_5.svg'
 import project6_img from '../assets/project_6.svg'
@@ -22,7 +22,7 @@ const mywork_data = [
         w_no:3,
         w_name:"Web design",
         w_img:project3_img,
-        // link:"",
+        link:"http://13.211.202.186:3000",
     }
 ]
  
